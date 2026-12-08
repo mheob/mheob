@@ -86,11 +86,11 @@ let mheob: FullStackEngineer = {
 ## 📈 Activities
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#53](https://github.com/mheob/wegweiser/issues/53) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-2. ❗ Opened issue [#52](https://github.com/mheob/wegweiser/issues/52) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-3. ❗ Opened issue [#50](https://github.com/mheob/wegweiser/issues/50) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-4. ❗ Opened issue [#49](https://github.com/mheob/wegweiser/issues/49) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-5. ❗ Opened issue [#20](https://github.com/mheob/wegweiser/issues/20) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+1. 🗣 Commented on [#679](https://github.com/mheob/itsb-web/pull/679#issuecomment-7492736421) in [mheob/itsb-web](https://github.com/mheob/itsb-web)
+2. 🗣 Commented on [#678](https://github.com/mheob/itsb-web/pull/678#issuecomment-7492726946) in [mheob/itsb-web](https://github.com/mheob/itsb-web)
+3. ❗ Opened issue [#60](https://github.com/mheob/wegweiser/issues/60) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+4. 🎉 Merged PR [#694](https://github.com/mheob/itsb-web/pull/694) in [mheob/itsb-web](https://github.com/mheob/itsb-web)
+5. 🎉 Merged PR [#696](https://github.com/mheob/itsb-web/pull/696) in [mheob/itsb-web](https://github.com/mheob/itsb-web)
 <!--END_SECTION:activity-->
 
 <!-- [![GitHub graph](https://activity-graph.herokuapp.com/graph?username=mheob&theme=react-dark)](https://github.com/mheob) -->

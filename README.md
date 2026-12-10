@@ -86,11 +86,11 @@ let mheob: FullStackEngineer = {
 ## 📈 Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#62](https://github.com/mheob/vereinsbote/pull/62) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-2. ℹ️ Labeled issue [#64](https://github.com/mheob/vereinsbote/issues/64) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-3. ℹ️ Labeled issue [#64](https://github.com/mheob/vereinsbote/issues/64) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-4. ❗ Opened issue [#64](https://github.com/mheob/vereinsbote/issues/64) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-5. ℹ️ Labeled issue [#63](https://github.com/mheob/vereinsbote/issues/63) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
+1. ❗ Opened issue [#225](https://github.com/mheob/kurze-url/issues/225) in [mheob/kurze-url](https://github.com/mheob/kurze-url)
+2. 🎉 Merged PR [#832](https://github.com/mheob/tsg-irlich-web/pull/832) in [mheob/tsg-irlich-web](https://github.com/mheob/tsg-irlich-web)
+3. 🎉 Merged PR [#830](https://github.com/mheob/tsg-irlich-web/pull/830) in [mheob/tsg-irlich-web](https://github.com/mheob/tsg-irlich-web)
+4. 🔒 Closed issue [#831](https://github.com/mheob/tsg-irlich-web/issues/831) in [mheob/tsg-irlich-web](https://github.com/mheob/tsg-irlich-web)
+5. 💪 Opened PR [#832](https://github.com/mheob/tsg-irlich-web/pull/832) in [mheob/tsg-irlich-web](https://github.com/mheob/tsg-irlich-web)
 <!--END_SECTION:activity-->
 
 <!-- [![GitHub graph](https://activity-graph.herokuapp.com/graph?username=mheob&theme=react-dark)](https://github.com/mheob) -->

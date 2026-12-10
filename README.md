@@ -43,7 +43,7 @@ let mheob: FullStackEngineer = {
     misc: ['GraphQL', 'REST', 'tRPC'],
     mobileApp: ['React Native'],
   },
-  currentFocus: ['NextJS', 'Astro', 'Go', 'NestJS'],
+  currentFocus: ['Angular', 'NextJS', 'Astro', 'Go', 'NestJS'],
 };
 ```
 

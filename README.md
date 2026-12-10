@@ -86,11 +86,11 @@ let mheob: FullStackEngineer = {
 ## 📈 Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#56](https://github.com/mheob/vereinsbote/pull/56) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-2. 🗣 Commented on [#50](https://github.com/mheob/vereinsbote/issues/50#issuecomment-7543604715) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-3. 🗣 Commented on [#49](https://github.com/mheob/vereinsbote/issues/49#issuecomment-7543604295) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-4. ❗ Opened issue [#57](https://github.com/mheob/vereinsbote/issues/57) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-5. ℹ️ Labeled issue [#57](https://github.com/mheob/vereinsbote/issues/57) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
+1. 🎉 Merged PR [#62](https://github.com/mheob/vereinsbote/pull/62) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
+2. ℹ️ Labeled issue [#64](https://github.com/mheob/vereinsbote/issues/64) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
+3. ℹ️ Labeled issue [#64](https://github.com/mheob/vereinsbote/issues/64) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
+4. ❗ Opened issue [#64](https://github.com/mheob/vereinsbote/issues/64) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
+5. ℹ️ Labeled issue [#63](https://github.com/mheob/vereinsbote/issues/63) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
 <!--END_SECTION:activity-->
 
 <!-- [![GitHub graph](https://activity-graph.herokuapp.com/graph?username=mheob&theme=react-dark)](https://github.com/mheob) -->

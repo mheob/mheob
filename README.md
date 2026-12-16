@@ -86,11 +86,11 @@ let mheob: FullStackEngineer = {
 ## 📈 Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#147](https://github.com/mheob/vereinsbote/pull/147) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-2. ❗ Opened issue [#148](https://github.com/mheob/vereinsbote/issues/148) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-3. ℹ️ Labeled issue [#148](https://github.com/mheob/vereinsbote/issues/148) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-4. 💪 Opened PR [#147](https://github.com/mheob/vereinsbote/pull/147) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-5. ℹ️ Labeled issue [#146](https://github.com/mheob/vereinsbote/issues/146) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
+1. 🎉 Merged PR [#703](https://github.com/mheob/itsb-web/pull/703) in [mheob/itsb-web](https://github.com/mheob/itsb-web)
+2. 💪 Opened PR [#703](https://github.com/mheob/itsb-web/pull/703) in [mheob/itsb-web](https://github.com/mheob/itsb-web)
+3. 🔒 Closed issue [#33](https://github.com/mheob/vereinsbote/issues/33) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
+4. ℹ️ Labeled issue [#702](https://github.com/mheob/itsb-web/issues/702) in [mheob/itsb-web](https://github.com/mheob/itsb-web)
+5. ❗ Opened issue [#702](https://github.com/mheob/itsb-web/issues/702) in [mheob/itsb-web](https://github.com/mheob/itsb-web)
 <!--END_SECTION:activity-->
 
 <!-- [![GitHub graph](https://activity-graph.herokuapp.com/graph?username=mheob&theme=react-dark)](https://github.com/mheob) -->

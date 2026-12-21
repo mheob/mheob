@@ -86,11 +86,11 @@ let mheob: FullStackEngineer = {
 ## 📈 Activities
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#121](https://github.com/mheob/wegweiser/issues/121) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-2. 🎉 Merged PR [#156](https://github.com/mheob/wegweiser/pull/156) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-3. ℹ️ Assigned PR [#156](https://github.com/mheob/wegweiser/pull/156) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-4. 💪 Opened PR [#156](https://github.com/mheob/wegweiser/pull/156) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-5. 🎉 Merged PR [#154](https://github.com/mheob/wegweiser/pull/154) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+1. ℹ️ Assigned PR [#52](https://github.com/mheob/hsv-neuwied-web/pull/52) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+2. 💪 Opened PR [#52](https://github.com/mheob/hsv-neuwied-web/pull/52) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+3. 🎉 Merged PR [#50](https://github.com/mheob/hsv-neuwied-web/pull/50) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+4. 🔒 Closed issue [#14](https://github.com/mheob/hsv-neuwied-web/issues/14) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+5. ℹ️ Assigned PR [#50](https://github.com/mheob/hsv-neuwied-web/pull/50) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
 <!--END_SECTION:activity-->
 
 <!-- [![GitHub graph](https://activity-graph.herokuapp.com/graph?username=mheob&theme=react-dark)](https://github.com/mheob) -->

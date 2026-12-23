@@ -86,11 +86,11 @@ let mheob: FullStackEngineer = {
 ## 📈 Activities
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#96](https://github.com/mheob/hsv-neuwied-web/issues/96) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-2. 🎉 Merged PR [#114](https://github.com/mheob/hsv-neuwied-web/pull/114) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-3. ℹ️ Assigned PR [#114](https://github.com/mheob/hsv-neuwied-web/pull/114) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-4. 💪 Opened PR [#114](https://github.com/mheob/hsv-neuwied-web/pull/114) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-5. 🎉 Merged PR [#112](https://github.com/mheob/hsv-neuwied-web/pull/112) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+1. 🎉 Merged PR [#118](https://github.com/mheob/hsv-neuwied-web/pull/118) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+2. ℹ️ Assigned PR [#118](https://github.com/mheob/hsv-neuwied-web/pull/118) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+3. 💪 Opened PR [#118](https://github.com/mheob/hsv-neuwied-web/pull/118) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+4. ℹ️ Labeled issue [#117](https://github.com/mheob/hsv-neuwied-web/issues/117) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+5. ❗ Opened issue [#117](https://github.com/mheob/hsv-neuwied-web/issues/117) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
 <!--END_SECTION:activity-->
 
 <!-- [![GitHub graph](https://activity-graph.herokuapp.com/graph?username=mheob&theme=react-dark)](https://github.com/mheob) -->

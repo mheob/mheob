@@ -86,11 +86,11 @@ let mheob: FullStackEngineer = {
 ## 📈 Activities
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#140](https://github.com/mheob/hsv-neuwied-web/issues/140#issuecomment-8060156374) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-2. 🗣 Commented on [#138](https://github.com/mheob/hsv-neuwied-web/issues/138#issuecomment-8060156010) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-3. 🔒 Closed issue [#152](https://github.com/mheob/hsv-neuwied-web/issues/152) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-4. 🎉 Merged PR [#201](https://github.com/mheob/hsv-neuwied-web/pull/201) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-5. ℹ️ Assigned PR [#201](https://github.com/mheob/hsv-neuwied-web/pull/201) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+1. 🔒 Closed issue [#459](https://github.com/mheob/config/issues/459) in [mheob/config](https://github.com/mheob/config)
+2. 🎉 Merged PR [#513](https://github.com/mheob/config/pull/513) in [mheob/config](https://github.com/mheob/config)
+3. ℹ️ Assigned PR [#513](https://github.com/mheob/config/pull/513) in [mheob/config](https://github.com/mheob/config)
+4. 💪 Opened PR [#513](https://github.com/mheob/config/pull/513) in [mheob/config](https://github.com/mheob/config)
+5. 🎉 Merged PR [#512](https://github.com/mheob/config/pull/512) in [mheob/config](https://github.com/mheob/config)
 <!--END_SECTION:activity-->
 
 <!-- [![GitHub graph](https://activity-graph.herokuapp.com/graph?username=mheob&theme=react-dark)](https://github.com/mheob) -->

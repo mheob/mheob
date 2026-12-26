@@ -18,5 +18,5 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           user_id: ${{ secrets.DAILYDEV_USER_ID }}
           commit_message: "Update `${filename}`"
-          committer_email: "tools@boehm.work"
+          committer_email: "3983539+mheob@users.noreply.github.com"
           committer_name: "Alex Böhm"

@@ -16,6 +16,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           COMMIT_MSG: Update README with the recent activity
-          COMMIT_EMAIL: tools@boehm.work
+          COMMIT_EMAIL: 3983539+mheob@users.noreply.github.com
           COMMIT_NAME: Alex Böhm
           MAX_LINES: 7

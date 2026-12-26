@@ -15,8 +15,8 @@ jobs:
       - name: Update Daily.dev-Card
         uses: dailydotdev/action-devcard@3.2.1
         with:
-          token: ${{ secrets.GH_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           user_id: ${{ secrets.DAILYDEV_USER_ID }}
           commit_message: "Update `${filename}`"
-          committer_email: "tools@boehm.work"
+          committer_email: "3983539+mheob@users.noreply.github.com"
           committer_name: "Alex Böhm"

@@ -86,11 +86,11 @@ let mheob: FullStackEngineer = {
 ## 📈 Activities
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#459](https://github.com/mheob/config/issues/459) in [mheob/config](https://github.com/mheob/config)
-2. 🎉 Merged PR [#513](https://github.com/mheob/config/pull/513) in [mheob/config](https://github.com/mheob/config)
-3. ℹ️ Assigned PR [#513](https://github.com/mheob/config/pull/513) in [mheob/config](https://github.com/mheob/config)
-4. 💪 Opened PR [#513](https://github.com/mheob/config/pull/513) in [mheob/config](https://github.com/mheob/config)
-5. 🎉 Merged PR [#512](https://github.com/mheob/config/pull/512) in [mheob/config](https://github.com/mheob/config)
+1. 🎉 Merged PR [#29](https://github.com/mheob/mheob/pull/29) in [mheob/mheob](https://github.com/mheob/mheob)
+2. ℹ️ Assigned PR [#29](https://github.com/mheob/mheob/pull/29) in [mheob/mheob](https://github.com/mheob/mheob)
+3. 💪 Opened PR [#29](https://github.com/mheob/mheob/pull/29) in [mheob/mheob](https://github.com/mheob/mheob)
+4. 🔒 Closed issue [#459](https://github.com/mheob/config/issues/459) in [mheob/config](https://github.com/mheob/config)
+5. 🎉 Merged PR [#513](https://github.com/mheob/config/pull/513) in [mheob/config](https://github.com/mheob/config)
 <!--END_SECTION:activity-->
 
 <!-- [![GitHub graph](https://activity-graph.herokuapp.com/graph?username=mheob&theme=react-dark)](https://github.com/mheob) -->

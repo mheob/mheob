@@ -86,11 +86,11 @@ let mheob: FullStackEngineer = {
 ## 📈 Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#210](https://github.com/mheob/hsv-neuwied-web/pull/210) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-2. ℹ️ Assigned PR [#210](https://github.com/mheob/hsv-neuwied-web/pull/210) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-3. 💪 Opened PR [#210](https://github.com/mheob/hsv-neuwied-web/pull/210) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-4. ℹ️ Labeled issue [#209](https://github.com/mheob/hsv-neuwied-web/issues/209) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
-5. ❗ Opened issue [#209](https://github.com/mheob/hsv-neuwied-web/issues/209) in [mheob/hsv-neuwied-web](https://github.com/mheob/hsv-neuwied-web)
+1. 🎉 Merged PR [#174](https://github.com/mheob/wegweiser/pull/174) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+2. ℹ️ Assigned PR [#174](https://github.com/mheob/wegweiser/pull/174) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+3. 💪 Opened PR [#174](https://github.com/mheob/wegweiser/pull/174) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+4. 🎉 Merged PR [#170](https://github.com/mheob/wegweiser/pull/170) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+5. ℹ️ Labeled issue [#173](https://github.com/mheob/wegweiser/issues/173) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
 <!--END_SECTION:activity-->
 
 <!-- [![GitHub graph](https://activity-graph.herokuapp.com/graph?username=mheob&theme=react-dark)](https://github.com/mheob) -->

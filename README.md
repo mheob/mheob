@@ -86,11 +86,11 @@ let mheob: FullStackEngineer = {
 ## 📈 Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#197](https://github.com/mheob/wegweiser/pull/197) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-2. ℹ️ Assigned PR [#197](https://github.com/mheob/wegweiser/pull/197) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-3. 💪 Opened PR [#197](https://github.com/mheob/wegweiser/pull/197) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
-4. ❌ Closed PR [#205](https://github.com/mheob/vereinsbote/pull/205) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
-5. 🗣 Commented on [#205](https://github.com/mheob/vereinsbote/pull/205#issuecomment-8233954623) in [mheob/vereinsbote](https://github.com/mheob/vereinsbote)
+1. ℹ️ Assigned PR [#202](https://github.com/mheob/wegweiser/pull/202) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+2. 💪 Opened PR [#202](https://github.com/mheob/wegweiser/pull/202) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+3. 🎉 Merged PR [#200](https://github.com/mheob/wegweiser/pull/200) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+4. ℹ️ Labeled issue [#201](https://github.com/mheob/wegweiser/issues/201) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
+5. ❗ Opened issue [#201](https://github.com/mheob/wegweiser/issues/201) in [mheob/wegweiser](https://github.com/mheob/wegweiser)
 <!--END_SECTION:activity-->
 
 <!-- [![GitHub graph](https://activity-graph.herokuapp.com/graph?username=mheob&theme=react-dark)](https://github.com/mheob) -->
